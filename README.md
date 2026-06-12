@@ -1,76 +1,39 @@
-# 💸 EquiSplit — Smart & Elegant Bill Splitter
+# Kharcha Pro ✨
 
-EquiSplit is a premium, client-side web utility designed to simplify sharing bills. Built with a sleek glassmorphic interface, dynamic animations, and multiple split methods, it takes the hassle out of dividing group expenses. 
+A premium, single-file web application to make splitting bills and settling debts with friends beautiful, simple, and entirely frictionless.
 
-Whether splitting dinner equally, itemizing complex receipts, or specifying custom shares, EquiSplit handles the math, generates individual UPI payment links, constructs scan-to-pay QR codes, and exports clean PDF statements.
+![Kharcha Pro Banner](https://img.shields.io/badge/Made%20for-India%20%F0%9F%87%AE%F0%9F%87%B3-orange?style=flat-square)
 
----
+## 🚀 Features
 
-## ✨ Features
+- **Three Split Modes**:
+  - ⚡ **Quick Split**: Split the bill equally among a group in seconds.
+  - ⚖️ **Unequal Split**: Assign custom amounts per person. Includes validation to ensure amounts never exceed the total bill.
+  - 🧾 **Itemized Split**: Split dish-by-dish. Assign who ate what, and let the app handle proportional taxes/tips automatically.
+  
+- **Instant UPI Payments**:
+  No more copy-pasting numbers. Input your UPI ID, and the app automatically generates universal "Pay via UPI" buttons for each person. One tap opens PhonePe, Google Pay, or Paytm with the exact amount pre-filled.
 
-*   **3 Split Modes**:
-    *   **Equal Split**: Divide the total bill, taxes, and tips equally.
-    *   **Itemized Split**: Add items/dishes and assign which people shared them.
-    *   **Custom Split**: Set precise custom shares for each person and easily distribute remainder amounts.
-*   **Smart Rounding**: Round individual shares up to the nearest rupee, with residual amounts automatically compiled back into the tip pool to ensure no fraction of money is lost.
-*   **UPI Integration**: Input a UPI ID to instantly generate customized deep links for payment.
-*   **Per-Person QR Codes**: Generates dynamic on-the-fly QR codes for each participant to make mobile scan-to-pay seamless.
-*   **PDF Export**: Download detailed invoices containing summaries, subtotal/tax/tip breakdowns, and scan-to-pay QR codes for each person.
-*   **Splits History**: Keeps a rolling history of your last 20 splits locally on your browser.
-*   **Animated Theme Engine**: Swap between a bright, elegant light mode and a deep, neon-glowing dark mode with smooth GSAP transitions.
-
----
+- **Split Summaries & Sharing**:
+  Generate clean, formatted text summaries of the split, categorized by event (e.g., Food, Travel) and group name. Seamlessly share directly via WhatsApp/messages using the native Web Share API.
+  
+- **Premium Design**:
+  Features a stunning, fluid mesh gradient background paired with a high-end glassmorphism aesthetic. Smooth scroll animations and intuitive tooltips make the user experience deeply engaging.
 
 ## 🛠️ Technology Stack
 
-*   **Frontend Structure**: Semantic HTML5.
-*   **Styling**: Vanilla CSS3 Custom Variables + Tailwind CSS (loaded via CDN) for responsive utility design.
-*   **Animations**: GreenSock Animation Platform (GSAP) for hardware-accelerated entrance cascades and smooth interactive scaling.
-*   **Icons**: Lucide Icons.
-*   **Libraries**:
-    *   [QRCode.js](https://github.com/soldair/node-qrcode) (via CDN) for dynamic QR code rendering on canvas.
-    *   [jsPDF](https://github.com/parallax/jsPDF) (via CDN) for PDF document compiling and export.
+- **HTML5**: Semantic and accessible structure.
+- **Vanilla CSS3**: Custom properties (variables), `@keyframes` animations, `backdrop-filter` for glass panels, and modern typography (`Sora` & `Inter`).
+- **Vanilla Javascript**: No frameworks needed. Lightweight DOM manipulation, intersection observers, and native browser APIs (Clipboard, Web Share).
 
----
+## 💡 How to Use
 
-## 🚀 How to Run Locally
+Because Kharcha Pro is an entirely self-contained, client-side application, there is no build step or backend to configure!
 
-Since EquiSplit is a client-side application, it has **zero backend dependencies** and runs directly in the browser.
+1. Clone or download the repository.
+2. Open `index.html` (or `kharcha-pro.html`) directly in any modern web browser.
+3. Start splitting!
 
-1.  Clone the repository or download the files.
-2.  Open `index.html` directly in any modern web browser:
-    *   Double-click the `index.html` file, or
-    *   Serve it using a simple HTTP server:
-        ```bash
-        # Python 3
-        python -m http.server 8000
-        
-        # Node.js
-        npx serve .
-        ```
-3.  Access the app in your browser at `http://localhost:8000`.
+## 🔒 Privacy First
 
----
-
-## 🌐 Deploy to GitHub Pages
-
-Because EquiSplit is a static single-page app, it is perfectly suited for free hosting on GitHub Pages:
-
-1.  Create a new repository on GitHub.
-2.  Push this project to your repository:
-    ```bash
-    git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-    git branch -M main
-    git push -u origin main
-    ```
-3.  Go to your repository settings on GitHub.
-4.  Navigate to the **Pages** tab on the left sidebar.
-5.  Under **Build and deployment**, select **Deploy from a branch**.
-6.  Select the `main` branch and `/ (root)` folder, then click **Save**.
-7.  Within a few minutes, your app will be live at `https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/`.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Everything happens right in your browser. Kharcha Pro does not send any bill amounts, names, or UPI IDs to any external server. Your financial data stays completely local to your device.
